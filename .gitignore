@@ -1,0 +1,72 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+venv/
+env/
+.venv/
+backend/v/
+backend/venv/
+
+# Tesseract trained data (large binary ~5MB+)
+backend/tessdata/*.traineddata
+
+# Sample files (PDFs/images not needed in repo)
+sample/
+verisys_sample/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build outputs
+frontend/build/
+*.log
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Output files (keep directory structure)
+backend/outputs/*.xlsx
+
+# Environment
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Model weights (if large)
+*.pt
+*.pth
+*.bin
+
+# Jupyter
+.ipynb_checkpoints/
